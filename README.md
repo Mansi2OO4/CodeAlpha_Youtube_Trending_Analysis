@@ -2,7 +2,6 @@
 
 ## About This Project
 I analyzed a dataset of 37,352 YouTube trending videos from India to find out what makes a video trend — which categories dominate, when creators upload, and whether video titles are positive or negative.
-This was built as part of my CodeAlpha Data Analytics Internship.
 
 ## What I Did
 - Cleaned and explored the dataset using Pandas
