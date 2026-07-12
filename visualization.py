@@ -1,4 +1,4 @@
-# TASK 3: Data Visualization
+# Data Visualization
 # Dataset: YouTube Trending Videos - India
 
 import pandas as pd
@@ -145,4 +145,4 @@ plt.savefig('chart7_top_channels.png', dpi=150)
 plt.show()
 print("Chart 7 saved!")
 
-print("\n All Charts Completed! Task 3 Done!")
+print("\n All Charts Completed!")
