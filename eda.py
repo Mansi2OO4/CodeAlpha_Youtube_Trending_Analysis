@@ -1,4 +1,4 @@
-# TASK 2: Exploratory Data Analysis (EDA)
+# Exploratory Data Analysis (EDA)
 # Dataset: YouTube Trending Videos - India
 
 # ---Import Libraries---
@@ -107,4 +107,3 @@ print(correlation)
 # --- Save cleaned data for Task 3 (Visualization) ---
 df.to_csv('cleaned_INvideos.csv', index=False)
 print("\nCleaned dataset saved as 'cleaned_INvideos.csv'")
-print("Task 2 --- EDA Completed!")
