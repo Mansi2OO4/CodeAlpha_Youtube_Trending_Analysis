@@ -1,4 +1,4 @@
-# TASK 4: Sentiment Analysis
+# Sentiment Analysis
 # Dataset: YouTube Trending Videos - India
 # Analyzing sentiment of video titles
 
@@ -166,5 +166,5 @@ plt.savefig('chart11_views_by_sentiment.png', dpi=150)
 plt.show()
 print("Chart 11 saved!")
 
-print("\nTask 4 - Sentiment Analysis Completed!")
+print("\nSentiment Analysis Completed!")
 print("Total charts created: 11")
